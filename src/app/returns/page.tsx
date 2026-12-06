@@ -14,7 +14,7 @@ export default function ReturnsPage() {
             <h1 className="mb-2 font-display text-3xl font-semibold text-foreground sm:text-4xl">
                 Returns &amp; Refunds
             </h1>
-            <p className="mb-10 text-sm text-muted">Last updated: August 2026</p>
+            <p className="mb-10 text-sm text-muted">Last updated: December 2026</p>
 
             <div className="prose prose-neutral max-w-none">
                 <p>
@@ -81,8 +81,8 @@ export default function ReturnsPage() {
                     </li>
                 </ul>
                 <p>
-                    Delivery is free on all orders, so there is no delivery charge to
-                    deduct from your refund.
+                    If your order included a delivery fee, it is not refunded, unless the
+                    item arrived damaged or was not what you ordered.
                 </p>
 
                 <h2>Damaged or incorrect items</h2>

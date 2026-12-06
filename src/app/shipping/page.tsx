@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
     title: "Shipping & Delivery",
     description:
-        "Free delivery across all seven emirates. Orders arrive within 0 to 3 days. Cash on delivery available with no extra fee.",
+           "Free delivery on orders of AED 800 or more across all seven emirates, AED 35 below that. Orders arrive within 0 to 3 days. Cash on delivery available.",
     alternates: { canonical: "/shipping" },
 };
 
@@ -14,7 +14,7 @@ export default function ShippingPage() {
             <h1 className="mb-2 font-display text-3xl font-semibold text-foreground sm:text-4xl">
                 Shipping &amp; Delivery
             </h1>
-            <p className="mb-10 text-sm text-muted">Last updated: August 2026</p>
+            <p className="mb-10 text-sm text-muted">Last updated: December 2026</p>
 
             <div className="prose prose-neutral max-w-none">
                 <h2>Where we deliver</h2>
@@ -25,8 +25,13 @@ export default function ShippingPage() {
 
                 <h2>Delivery cost</h2>
                 <p>
-                    <strong>Free delivery on every order</strong>, anywhere in the UAE.
-                    No minimum spend.
+                    <strong>Free delivery on orders of AED 800 or more</strong>, anywhere
+                    in the UAE. For orders under AED 800, delivery is{" "}
+                    <strong>AED 35</strong>.
+                </p>
+                <p>
+                    The delivery fee is shown in your order summary at checkout, before
+                    you place your order.
                 </p>
 
                 <h2>Delivery time</h2>
