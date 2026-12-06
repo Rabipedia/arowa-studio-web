@@ -49,8 +49,9 @@ export default function ContactPage() {
                 <h2>Where we deliver</h2>
                 <p>
                     We deliver across all seven emirates: Dubai, Abu Dhabi, Sharjah,
-                    Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Free delivery,
-                    with cash on delivery available.
+                    Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Delivery is free
+                    on orders of AED 800 or more and AED 35 below that, with cash on
+                    delivery available.
                 </p>
 
                 <h2>Orders</h2>

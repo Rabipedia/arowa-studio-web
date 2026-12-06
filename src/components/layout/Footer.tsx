@@ -27,9 +27,9 @@ export default async function Footer() {
                         Curated home and lifestyle products for modern living in the UAE.
                     </p>
                     <p className="mt-4 text-sm leading-relaxed text-white/70">
-                        Free delivery to your door across the UAE: Dubai, Abu Dhabi,
-                        Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah.
-                        Cash on delivery available.
+                        Delivery to your door across the UAE: Dubai, Abu Dhabi, Sharjah,
+                        Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Free on orders
+                        of AED 800 or more, AED 35 below that. Cash on delivery available.
                     </p>
                     <ul className="mt-4 space-y-2 text-sm text-white/70">
                         <li>
